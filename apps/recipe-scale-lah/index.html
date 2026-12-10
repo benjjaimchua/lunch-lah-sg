@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Recipe Scale</title>
+  <meta name="description" content="Adjust ingredient amounts when cooking for more or fewer people.">
+  <link rel="icon" href="./icon.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body data-theme="kopi">
+  <main>
+    <header>
+      <h1>Recipe Scale</h1>
+      <p>Adjust an ingredient amount when cooking for more or fewer people.</p>
+    </header>
+    <section aria-label="Scale a recipe">
+      <label>Original servings <input id="original" type="number" min="1" max="1000" step="1" value="4" required></label>
+      <label>Desired servings <input id="desired" type="number" min="1" max="1000" step="1" value="6" required></label>
+      <label>Ingredient amount <input id="amount" type="number" min="0" step="any" value="250" required></label>
+      <label>Unit <select id="unit"><option>g</option><option>ml</option><option>tbsp</option><option>tsp</option><option>cups</option><option>pieces</option></select></label>
+      <output id="scaled" aria-live="polite"></output>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
