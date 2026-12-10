@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-SG">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Market Unit Price</title>
+  <meta name="description" content="Compare two grocery packs by their price per 100 grams.">
+  <link rel="icon" href="./icon.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+  <style>
+    fieldset { border: 1px solid #d2c9b5; border-radius: 10px; min-width: 0; }
+    fieldset + fieldset { margin-top: 10px; }
+    legend { color: #25614a; font-weight: 700; }
+  </style>
+</head>
+<body data-theme="bill">
+  <main>
+    <header>
+      <h1>Market Unit Price</h1>
+      <p>Compare two grocery packs by their price per 100 grams.</p>
+    </header>
+    <section aria-label="Compare packs">
+      <fieldset>
+        <legend>Pack A</legend>
+        <label>Price (S$) <input id="price-a" type="number" min="0" max="1000000" step="0.01" value="3.50" required></label>
+        <label>Weight (g) <input id="grams-a" type="number" min="1" max="10000000" step="1" value="400" required></label>
+      </fieldset>
+      <fieldset>
+        <legend>Pack B</legend>
+        <label>Price (S$) <input id="price-b" type="number" min="0" max="1000000" step="0.01" value="4.20" required></label>
+        <label>Weight (g) <input id="grams-b" type="number" min="1" max="10000000" step="1" value="500" required></label>
+      </fieldset>
+      <output id="comparison" aria-live="polite"></output>
+      <output id="winner" aria-live="polite"></output>
+    </section>
+  </main>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
